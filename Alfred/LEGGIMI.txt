@@ -1,0 +1,31 @@
+RobotReady - sito con Alfred (versione del 22 novembre 2026)
+
+Contenuto della cartella
+- RobotReady_Sito.html   il sito completo in un solo file: catalogo, Alfred e sistema di scelta del robot,
+                         formazione, manutenzione e assistenza. Database e motore sono dentro il file.
+- chiave_api.js          la chiave API di Alfred. È l'unica cosa da compilare.
+- LEGGIMI.txt            questo file.
+
+Come si avvia
+1. Estrai la cartella dove vuoi, tenendo i due file insieme.
+2. Apri chiave_api.js con il Blocco note, incolla la chiave sk-ant-... al posto di
+   INCOLLA_QUI_LA_CHIAVE lasciando gli apici, e salva.
+3. Apri RobotReady_Sito.html con doppio clic (Chrome o Edge).
+4. Vai su "Trova il robot con Alfred". In alto il pallino del modello deve essere verde.
+
+Cosa serve
+- Connessione internet: Alfred chiama api.anthropic.com e i font arrivano da Google Fonts.
+- Una chiave API Anthropic con credito. Il modello impostato è claude-sonnet-5-5 e si può
+  cambiare dalle impostazioni di Alfred (clic sul pallino del modello).
+- Niente da installare: nessun server, nessun database esterno.
+
+Se Alfred non risponde
+- "Il modello linguistico non è collegato": la chiave manca o non inizia con sk-ant-.
+- "la chiave API non è valida": la chiave è sbagliata o revocata.
+- "troppe richieste o credito API esaurito": verifica il credito sulla console Anthropic.
+- "nessuna connessione verso api.anthropic.com": rete assente o bloccata da firewall o proxy.
+Nei casi di errore Alfred continua a lavorare con le regole del motore, quindi il sito resta usabile.
+
+Attenzione
+- Non pubblicare il sito con la chiave dentro chiave_api.js: chiunque potrebbe leggerla.
+- I progetti di Alfred e la lista preventivo restano salvati nel browser del computer.
