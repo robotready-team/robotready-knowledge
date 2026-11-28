@@ -1,0 +1,36 @@
+{
+  "steps": [
+    {
+      "type": "task",
+      "name": "raggiungi_sala_ambrogio",
+      "to": {
+        "id": 154,
+        "name": "Sala Ambrogio"
+      }
+    },
+        {
+      "type": "task",
+      "name": "raggiungi_sala_vespucci",
+      "to": {
+        "id": 177,
+        "name": "Sala vespucci"
+      }
+    },
+        {
+      "type": "task",
+      "name": "raggiungi_room450",
+      "to": {
+        "id": 164,
+        "name": "Sala room450"
+      }
+    },
+           {
+      "type": "task",
+      "name": "raggiungi_sala_vespucci",
+      "to": {
+        "id": 177,
+        "name": "Sala vespucci"
+      }
+    }
+  ]
+}

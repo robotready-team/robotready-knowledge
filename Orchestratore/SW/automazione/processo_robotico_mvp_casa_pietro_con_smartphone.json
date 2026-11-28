@@ -1,0 +1,133 @@
+{
+  "steps": [
+    {
+		"type": "task",
+		"name": "door_pin_pad",
+		"to": {
+		"id": 3,
+		"name": "door_pin_pad"
+		}
+    },
+	{
+	"type": "api_pinpad",
+	"ip_addr": "192.168.1.26",
+	"operazioni": [
+		{
+		"azione": "verifica_stato_porta",
+		"ripeti": "5",
+		"delay": 2
+		},
+		{
+		"azione": "inserisci_pin",
+		"pin": "0000",
+		"delay": 2
+		},
+		{
+		"azione": "inserisci_pin",
+		"pin": "1234",
+		"delay": 0
+		}
+		]
+	},
+	{
+		"type": "task",
+		"name": "food_outlet",
+		"to": {
+		"id": 2,
+		"name": "food_outlet"
+	}
+    },
+		{
+		"type": "task",
+		"name": "door_pin_pad",
+		"to": {
+		"id": 3,
+		"name": "door_pin_pad"
+		}
+	},
+	{
+	"type": "api_pinpad",
+	"ip_addr": "192.168.1.26",
+	"operazioni": [
+		{
+		"azione": "verifica_stato_porta",
+		"ripeti": "5",
+		"delay": 2
+		},
+		{
+		"azione": "inserisci_pin",
+		"pin": "1234",
+		"delay": 0
+		}
+		]
+	},
+	{
+		"type": "task",
+		"name": "attesa_ascensore",
+		"to": {
+		"id": 4,
+		"name": "attesa_ascensore"
+		}
+    },
+	 {
+	  "type": "api_ascensore",
+	  "ip_addr": "192.168.1.25",
+	  "operazioni": [
+		{
+		  "azione": "verifica_se_è_libero",
+		  "ripeti": "100"
+		},
+		{
+		  "azione": "chiama_e_attendi",
+		  "piano": "5"
+		}
+	  ]
+	},
+	{
+		"type": "task",
+		"name": "cabina_ascensore",
+		"to": {
+		"id": 5,
+		"name": "cabina_ascensore"
+	}
+	},
+	 {
+	  "type": "api_ascensore",
+	  "ip_addr": "192.168.1.25",
+	  "operazioni": [
+		{
+		  "azione": "verifica_se_è_libero",
+		  "ripeti": "100"
+		},
+		{
+		  "azione": "chiama_e_attendi",
+		  "piano": "15"
+		}
+	  ]
+	},
+	{
+		"type": "task",
+		"name": "attesa_ascensore",
+		"to": {
+		"id": 4,
+		"name": "attesa_ascensore"
+		}
+    },
+	{
+		"type": "task",
+		"name": "riconsegna",
+		"to": {
+		"id": 6,
+		"name": "riconsegna"
+	}
+	},
+		{
+		"type": "task",
+		"name": "charging_pile",
+		"to": {
+		"id": 1,
+		"name": "charging_pile"
+	}
+	}
+  ]
+}

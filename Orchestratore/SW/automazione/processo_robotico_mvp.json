@@ -1,0 +1,25 @@
+{
+  "steps": [
+   	{
+	"type": "api_pinpad",
+	"ip_addr": "127.0.0.1:8081",
+	"operazioni": [
+		{
+		"azione": "verifica_stato_porta",
+		"ripeti": "5",
+		"delay": 2
+		},
+		{
+		"azione": "inserisci_pin",
+		"pin": "0000",
+		"delay": 2
+		},
+		{
+		"azione": "inserisci_pin",
+		"pin": "1234",
+		"delay": 0
+		}
+		]
+	}
+  ]
+}

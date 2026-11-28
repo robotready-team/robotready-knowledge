@@ -1,0 +1,129 @@
+{
+  "steps": [
+    {
+		"type": "task",
+		"name": "raggiungi_braccio_robotico",
+		"to": {
+		"id": 2,
+		"name": "raggiungi_braccio_robotico"
+		}
+    },
+    	{
+	"type": "muovi_roarm",
+	"filename": "/home/pietro82/Documents/BBS/PW_/zucchetti/orchestratore/RoArm-M2-S/source/roarm_ciclo_semplice_mvp.py"
+    },
+    {
+		"type": "task",
+		"name": "raggiungi_portapinpad_uscita",
+		"to": {
+		"id": 3,
+		"name": "raggiungi_portapinpad_uscita"
+	}
+    },
+	{
+	"type": "api_pinpad",
+	"ip_addr": "192.168.0.104",
+	"operazioni": [
+		{
+		"azione": "verifica_stato_porta",
+		"ripeti": "5",
+		"delay": 2
+		},
+		{
+		"azione": "inserisci_pin",
+		"pin": "0000",
+		"delay": 2
+		},
+		{
+		"azione": "inserisci_pin",
+		"pin": "1234",
+		"delay": 0
+		}
+		]
+	},
+	{
+		"type": "task",
+		"name": "vai_ad_attesa_ascensore",
+		"to": {
+		"id": 4,
+		"name": "vai_ad_attesa_ascensore"
+		}
+    },
+	 {
+	  "type": "api_ascensore",
+	  "ip_addr": "192.168.0.105",
+	  "operazioni": [
+		{
+		  "azione": "verifica_se_è_libero",
+		  "ripeti": "100"
+		},
+		{
+		  "azione": "chiama_e_attendi",
+		  "piano": "5"
+		}
+	  ]
+	},
+	{
+		"type": "task",
+		"name": "cabina_ascensorevera",
+		"to": {
+		"id": 8,
+		"name": "cabina_ascensorevera"
+	}
+	},
+	 {
+	  "type": "api_ascensore",
+	  "ip_addr": "192.168.0.105",
+	  "operazioni": [
+		{
+		  "azione": "verifica_se_è_libero",
+		  "ripeti": "100"
+		},
+		{
+		  "azione": "chiama_e_attendi",
+		  "piano": "15"
+		}
+	  ]
+	},
+    {
+		"type": "task",
+		"name": "raggiungi_portapinpad_ingresso",
+		"to": {
+		"id": 6,
+		"name": "raggiungi_portapinpad_ingresso"
+		}
+		},
+		{
+	"type": "api_pinpad",
+	"ip_addr": "192.168.0.104",
+	"operazioni": [
+		{
+		"azione": "verifica_stato_porta",
+		"ripeti": "5",
+		"delay": 2
+		},
+		{
+		"azione": "inserisci_pin",
+		"pin": "1234",
+		"delay": 0
+		}
+		]
+	},
+	{
+		"type": "task",
+		"name": "riconsegna",
+		"to": {
+		"id": 6,
+		"name": "riconsegna"
+	}
+	},
+		{
+		"type": "task",
+		"name": "charging_pile",
+		"to": {
+		"id": 1,
+		"name": "charging_pile"
+	}
+	}
+  ]
+}

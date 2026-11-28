@@ -1,0 +1,5 @@
+# Dipendenze dell'orchestratore (Python 3.12). tkinter è nella libreria standard
+# ma su Debian/Ubuntu va installato col sistema: sudo apt install python3-tk
+requests>=2.31
+customtkinter>=5.2
+pillow>=10.0

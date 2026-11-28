@@ -1,0 +1,918 @@
+07:36:26  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:26  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:26  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 154,
+      "remainingLengthEstimate": -1,
+      "remainingTimeEstimate": -1,
+      "scheduleId": 0,
+      "statusCode": "ARRIVED_AT_DESTINATION",
+      "totalLengthEstimate": -1,
+      "totalTimeEstimate": -1,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": -1,
+    "currentState": "ARRIVEDATDESTINATION",
+    "currentTaskId": "4xZjrhPERj3wqeroOZmM"
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:28  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:28  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:28  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": -1,
+      "remainingTimeEstimate": -1,
+      "scheduleId": 0,
+      "statusCode": "IDLE",
+      "totalLengthEstimate": -1,
+      "totalTimeEstimate": -1,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "IDLE",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:29  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:29  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:29  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": -1,
+      "remainingTimeEstimate": -2.5,
+      "scheduleId": 0,
+      "statusCode": "RUNNING",
+      "totalLengthEstimate": -1,
+      "totalTimeEstimate": -2.5,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "RUNNING",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:31  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:31  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:31  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": 8.056692,
+      "remainingTimeEstimate": 20.141731,
+      "scheduleId": 0,
+      "statusCode": "RUNNING",
+      "totalLengthEstimate": 8.133177,
+      "totalTimeEstimate": 20.332943,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "RUNNING",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:31  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:31  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:31  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": 7.7322526,
+      "remainingTimeEstimate": 19.330631,
+      "scheduleId": 0,
+      "statusCode": "RUNNING",
+      "totalLengthEstimate": 8.133177,
+      "totalTimeEstimate": 20.332943,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "RUNNING",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:33  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:33  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:33  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": 7.1565204,
+      "remainingTimeEstimate": 17.8913,
+      "scheduleId": 0,
+      "statusCode": "RUNNING",
+      "totalLengthEstimate": 8.133177,
+      "totalTimeEstimate": 20.332943,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "RUNNING",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:34  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:34  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:34  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": 6.2589717,
+      "remainingTimeEstimate": 15.647429,
+      "scheduleId": 0,
+      "statusCode": "RUNNING",
+      "totalLengthEstimate": 8.133177,
+      "totalTimeEstimate": 20.332943,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "RUNNING",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:34  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:34  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:34  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": 5.4700084,
+      "remainingTimeEstimate": 13.675021,
+      "scheduleId": 0,
+      "statusCode": "RUNNING",
+      "totalLengthEstimate": 8.133177,
+      "totalTimeEstimate": 20.332943,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "RUNNING",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:35  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:35  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:35  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": 4.628798,
+      "remainingTimeEstimate": 11.571995,
+      "scheduleId": 0,
+      "statusCode": "RUNNING",
+      "totalLengthEstimate": 8.133177,
+      "totalTimeEstimate": 20.332943,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "RUNNING",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:36  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:36  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:36  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": 3.8842165,
+      "remainingTimeEstimate": 9.710542,
+      "scheduleId": 0,
+      "statusCode": "RUNNING",
+      "totalLengthEstimate": 8.133177,
+      "totalTimeEstimate": 20.332943,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "RUNNING",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:37  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:37  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:37  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": 3.282576,
+      "remainingTimeEstimate": 8.20644,
+      "scheduleId": 0,
+      "statusCode": "RUNNING",
+      "totalLengthEstimate": 8.133177,
+      "totalTimeEstimate": 20.332943,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "RUNNING",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:38  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:38  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:38  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": 2.7129102,
+      "remainingTimeEstimate": 6.782275,
+      "scheduleId": 0,
+      "statusCode": "RUNNING",
+      "totalLengthEstimate": 8.133177,
+      "totalTimeEstimate": 20.332943,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "RUNNING",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:39  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:39  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:39  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": 1.9886351,
+      "remainingTimeEstimate": 4.9715877,
+      "scheduleId": 0,
+      "statusCode": "RUNNING",
+      "totalLengthEstimate": 8.133177,
+      "totalTimeEstimate": 20.332943,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "RUNNING",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:40  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:40  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:40  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": 1.217151,
+      "remainingTimeEstimate": 3.0428777,
+      "scheduleId": 0,
+      "statusCode": "RUNNING",
+      "totalLengthEstimate": 8.133177,
+      "totalTimeEstimate": 20.332943,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "RUNNING",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:42  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:42  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:42  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": 0.5752872,
+      "remainingTimeEstimate": 1.4382181,
+      "scheduleId": 0,
+      "statusCode": "RUNNING",
+      "totalLengthEstimate": 8.133177,
+      "totalTimeEstimate": 20.332943,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "RUNNING",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:42  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:42  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:42  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": 0.24313566,
+      "remainingTimeEstimate": 0.60783917,
+      "scheduleId": 0,
+      "statusCode": "RUNNING",
+      "totalLengthEstimate": 8.133177,
+      "totalTimeEstimate": 20.332943,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "RUNNING",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:44  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:44  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:44  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": 0.07348747,
+      "remainingTimeEstimate": 0.18371867,
+      "scheduleId": 0,
+      "statusCode": "RUNNING",
+      "totalLengthEstimate": 8.133177,
+      "totalTimeEstimate": 20.332943,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "RUNNING",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:45  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:45  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:45  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": 0.09445872,
+      "remainingTimeEstimate": 0.23614681,
+      "scheduleId": 0,
+      "statusCode": "RUNNING",
+      "totalLengthEstimate": 8.133177,
+      "totalTimeEstimate": 20.332943,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "RUNNING",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:46  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:46  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:46  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": -1,
+      "remainingTimeEstimate": -1,
+      "scheduleId": 0,
+      "statusCode": "ARRIVED_AT_DESTINATION",
+      "totalLengthEstimate": -1,
+      "totalTimeEstimate": -1,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "ARRIVEDATDESTINATION",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:46  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:46  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:46  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": -1,
+      "remainingTimeEstimate": -1,
+      "scheduleId": 0,
+      "statusCode": "ARRIVED_AT_DESTINATION",
+      "totalLengthEstimate": -1,
+      "totalTimeEstimate": -1,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": true
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": 187,
+    "currentState": "ARRIVEDATDESTINATION",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "nextPointIds": [
+      154
+    ]
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 154,
+    "taskId": "4xZjrhPERj3wqeroOZmM",
+    "timestamp": 1793255785527
+  }
+}
+07:36:47  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:47  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:47  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": -1,
+      "remainingTimeEstimate": -1,
+      "scheduleId": 0,
+      "statusCode": "ARRIVED_AT_DESTINATION",
+      "totalLengthEstimate": -1,
+      "totalTimeEstimate": -1,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": -1,
+    "currentState": "ARRIVEDATDESTINATION",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6"
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 187,
+    "taskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "timestamp": 1793255806995
+  }
+}
+07:36:49  INFO  Evento ricevuto su topic non gestito: 'unknown'
+07:36:49  INFO  Attributes:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "node_name": "navigationState"
+}
+07:36:49  INFO  Payload completo:
+{
+  "bt_address": "60:FB:00:91:0E:6A",
+  "changed_path": "robots/60:FB:00:91:0E:6A",
+  "node": {
+    "name": "navigationState",
+    "value": {
+      "description": "",
+      "destinationId": 0,
+      "remainingLengthEstimate": -1,
+      "remainingTimeEstimate": -1,
+      "scheduleId": 0,
+      "statusCode": "IDLE",
+      "totalLengthEstimate": -1,
+      "totalTimeEstimate": -1,
+      "waitingConfirmation": {
+        "api": false,
+        "robot": false
+      }
+    }
+  },
+  "currentNavigationTask": {
+    "currentPoint": -1,
+    "currentState": "IDLE",
+    "currentTaskId": "sAjanmaHB7AJ2ZrtdZt6"
+  },
+  "lastTaskOutcome": {
+    "outcome": "COMPLETED",
+    "pointId": 187,
+    "taskId": "sAjanmaHB7AJ2ZrtdZt6",
+    "timestamp": 1793255806995
+  }
+}
+
+
+

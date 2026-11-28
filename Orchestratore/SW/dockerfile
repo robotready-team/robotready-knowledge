@@ -1,0 +1,25 @@
+FROM ubuntu:24.04
+
+RUN apt-get update && apt-get install -y \
+    autossh \
+    openssh-client \
+    nginx \
+    && rm -rf /var/lib/apt/lists/*
+
+# Copia la chiave SSH
+COPY ssh-key-2026-10-25.key /root/.ssh/id_rsa
+RUN chmod 400 /root/.ssh/id_rsa
+
+# Evita verifica host al primo collegamento
+RUN echo "StrictHostKeyChecking no" >> /etc/ssh/ssh_config
+
+# Copia la pagina web
+COPY html/ /var/www/html/
+
+# Script di avvio
+COPY start.sh /start.sh
+RUN chmod +x /start.sh
+
+EXPOSE 8080
+
+CMD ["/start.sh"]

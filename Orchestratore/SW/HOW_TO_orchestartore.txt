@@ -1,0 +1,60 @@
+1. Copia la chiave SSH nella cartella
+cp ~/Documents/BBS/PW_/zucchetti/Oracle_cloud/ssh-key-2026-10-22.key .
+chmod 400 ssh-key-2026-10-22.key
+
+### crea dockerfile
+FROM ubuntu:24.04
+
+RUN apt-get update && apt-get install -y \
+    autossh \
+    openssh-client \
+    nginx \
+    && rm -rf /var/lib/apt/lists/*
+
+# Copia la chiave SSH
+COPY ssh-key-2026-10-22.key /root/.ssh/id_rsa
+RUN chmod 400 /root/.ssh/id_rsa
+
+# Evita verifica host al primo collegamento
+RUN echo "StrictHostKeyChecking no" >> /etc/ssh/ssh_config
+
+# Copia la pagina web
+COPY html/ /var/www/html/
+
+# Script di avvio
+COPY start.sh /start.sh
+RUN chmod +x /start.sh
+
+EXPOSE 8080
+
+CMD ["/start.sh"]
+
+### crea script di avvio start.sh
+#!/bin/bash
+
+# Avvia Nginx
+nginx
+
+# Avvia il tunnel SSH inverso
+# La porta 8080 della VM Oracle viene forwardata alla porta 80 locale
+autossh -M 0 -N \
+    -o "ServerAliveInterval=30" \
+    -o "ServerAliveCountMax=3" \
+    -o "ExitOnForwardFailure=yes" \
+    -R 8080:localhost:80 \
+    ubuntu@129.152.20.199 &
+
+# Mantieni il container vivo
+tail -f /dev/null
+
+##################
+pietro82@pietro82-Precision-7560:~/Documents/BBS/PW_/zucchetti/orchestratore$ docker run -d --name orchestratore robotready-orchestratore
+9c71c8ad3da005ae3542b25d5da19d56416a114cb9b31ab373871db59c47f0ff
+pietro82@pietro82-Precision-7560:~/Documents/BBS/PW_/zucchetti/orchestratore$ docker ps
+CONTAINER ID   IMAGE                      COMMAND       CREATED         STATUS         PORTS      NAMES
+9c71c8ad3da0   robotready-orchestratore   "/start.sh"   9 seconds ago   Up 8 seconds   8080/tcp   orchestratore
+pietro82@pietro82-Precision-7560:~/Documents/BBS/PW_/zucchetti/orchestratore$ docker logs orchestratore
+Warning: Permanently added 'robotready.duckdns.org' (ED25519) to the list of known hosts.
+pietro82@pietro82-Precision-7560:~/Documents/BBS/PW_/zucchetti/orchestratore$ 
+
+

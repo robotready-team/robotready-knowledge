@@ -1,0 +1,2 @@
+export GIT_SSH_COMMAND='ssh -i ~/.ssh/deploy_robotready_orchestratore  -o IdentitiesOnly=yes'
+git clone git@github.com:pietrocalo82-cpu/robotready_orchestratore.git

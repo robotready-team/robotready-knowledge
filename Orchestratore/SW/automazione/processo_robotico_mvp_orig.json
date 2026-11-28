@@ -1,0 +1,59 @@
+{
+  "steps": [
+    {
+      "type": "task",
+      "name": "raggiungi_braccio_robotico",
+      "to": {
+        "id": 154,
+        "name": "Sala Ambrogio"
+      }
+    },
+	{
+	"type": "muovi_roarm",
+	"filename": "/home/pietro82/Documents/BBS/PW_/zucchetti/orchestratore/RoArm-M2-S/source/roarm_ciclo_prova.py"
+    },
+	{
+	  "type": "api_pinpad",
+	  "ip_addr": "127.0.0.1",
+	  "operazioni": [
+	   {
+	   	"azione": "verifica_stato_porta",
+	   	"ripeti": "5",
+	   	"delay": 2
+	   },
+	   {
+	   	"azione": "inserisci_pin",
+	   	"pin": "0000",
+	   	"delay": 2
+	   },
+	   {
+		"azione": "inserisci_pin",
+	   	"pin": "1234",
+	   	"delay": 0
+	   }
+	  ]
+	 },
+	 {
+	  "type": "api_ascensore",
+	  "ip_addr": "127.0.0.1",
+	  "operazioni": [
+		{
+		  "azione": "verifica_se_è_libero",
+		  "ripeti": "100"
+		},
+		{
+		  "azione": "chiama_e_attendi",
+		  "piano": "5"
+		}
+	  ]
+	},
+    {
+      "type": "task",
+      "name": "torna_alla_base_di_ricarica",
+      "to": {
+        "id": 187,
+        "name": "Charging pile"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "demo",
+  "steps": [
+	 {"type": "task",
+	 "name": "go_to_braccio_robotico",
+	 "description": "L orchestratore esegue il task avviando il T8 verso il punto di carico robotizzato",
+	 "to": {
+		"id": 154,
+		"bindMapMD5": "2aa22ec507b25ab04fa9deb8c34d6d16",
+		"name": "Sala demo ambrogio"
+	  },
+	  "timeout": 500},
+	{"type": "http",
+	 "target": "elevator",
+	  "method": "POST",
+	  "path": "/call",
+	  "body": {
+	      "floor": 2
+	      }
+         }
+     ]
+}
